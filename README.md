@@ -2,7 +2,7 @@
 
 <p align="center">
   I'm a <strong>software engineering undergraduate</strong> who builds booking and billing apps.<br>
-  I explore ethical hacking with <strong>Kali Linux</strong> and make AI-generated vehicle showcases for YouTube.
+  I explore ethical hacking with <strong>Kali Linux</strong> and make AI generated videos for YouTube.
 </p>
 
 <p align="center">
