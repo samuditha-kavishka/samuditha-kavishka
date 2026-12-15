@@ -35,7 +35,4 @@
 
 ## Contributions
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/github-contribution-grid-snake.svg" alt="Animated snake moving through my GitHub contribution calendar">
-</picture>
+<img width="100%" src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/city.svg" alt="Contribution City. Each foreground building represents one day of the last six weeks. Taller towers show more contributions.">
