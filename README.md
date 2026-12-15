@@ -1,49 +1,36 @@
-<h1 align="center">
-  👋 Hi, I'm Samuditha Kavishka!
-</h1>
+<h1 align="center">Hi, I'm Samuditha Kavishka 👋</h1>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineering+Undergraduate;Full-Stack+Developer;AI+Content+Creator;&font=Fira+Code&center=true&width=500&height=50&color=3776AB&vCenter=true&pause=1000&size=24" alt="Typing Bio Animation" />
-</div>
+<p align="center">
+  <strong>Software Engineering Undergraduate · Full-Stack Developer · AI Video Creator</strong>
+</p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/samuditha-kavishka-40235b363/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="https://github.com/samuditha-kavishka?tab=repositories"><img alt="Browse my repositories" src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
-### 🧐 About Me
+## Featured projects
 
-- 🎓 **Studies:** Software Engineering Undergraduate.
-- 🛡️ **Interests:** Ethical Hacking with **Kali Linux**.
-- 🤖 **Creative:** Developing AI-generated cinematic vehicle showcases for YouTube.
-- 💬 **Ask me about:** Java, Python, or Web Development.
+I build web apps for people on both sides of a service, from guests booking a stay to staff managing reservations.
 
----
+| Project | What I built | Stack |
+| :--- | :--- | :--- |
+| [**Forest Peak Cabana**](https://github.com/samuditha-kavishka/forest-peak-cabana) | A resort booking site with guest accounts and separate portals for staff and administrators. | PHP · MySQL |
+| [**Sports Club ERP**](https://github.com/samuditha-kavishka/Sports-Club-ERP) | A sports club management prototype that connects a React interface to a C# API. | Next.js · ASP.NET Core · SQLite |
 
-### 🛠️ Tech Stack & Tools
+## Languages and tools
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,html,java,spring,kali,idea,github,pvs" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,py,html,php,mysql,react,nextjs,cs,dotnet,kali,idea,github&perline=7" alt="Java, Spring, Python, HTML, PHP, MySQL, React, Next.js, C#, .NET, Kali Linux, IntelliJ IDEA and GitHub">
+</p>
 
----
+## Beyond web development
 
-### 🐍 Contribution Snake
-<div align="center">
-  <img src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</div>
+- 🛡️ I explore ethical hacking with **Kali Linux**.
+- 🎬 I use AI to create **cinematic vehicle showcases** for YouTube.
 
----
+Working on something in **Java**, **Python** or **web development**? [Let's talk on LinkedIn](https://www.linkedin.com/in/samuditha-kavishka-40235b363/).
 
-### 🤟 Connect With Me
+## Contributions
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/samuditha-kavishka-40235b363/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=3776AB&height=100&section=footer" width="100%" />
-</div>
+<img width="100%" src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/github-contribution-grid-snake.svg" alt="Animated snake moving through my GitHub contribution calendar">
