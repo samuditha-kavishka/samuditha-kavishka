@@ -1,4 +1,4 @@
-<img src="./night-shift.svg" width="100%" alt="Hi, I'm Samuditha Kavishka, a full-stack developer. A hooded programmer types against a rainy red skyline.">
+<img src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/f3d90747203155e31b44d5627fef332b3cc31e1d/night-shift.svg" width="100%" alt="Hi, I'm Samuditha Kavishka, a software engineering undergraduate, full-stack developer and content creator. A hooded programmer types against a rainy red skyline.">
 
 <p align="center">
   I'm a <strong>software engineering undergraduate</strong> who builds booking and billing apps.<br>
