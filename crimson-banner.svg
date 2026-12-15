@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="title">
+<title id="title">Hi, I'm Samuditha Kavishka</title>
+<defs>
+  <radialGradient id="night"><stop stop-color="#10060c"/><stop offset=".65" stop-color="#23040c"/><stop offset="1" stop-color="#500414"/></radialGradient>
+  <radialGradient id="glow"><stop stop-color="#ff1239" stop-opacity=".85"/><stop offset="1" stop-color="#99001b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="silk"><stop stop-color="#ff1743"/><stop offset=".28" stop-color="#fd2449" stop-opacity=".4"/><stop offset=".5" stop-color="#88031c" stop-opacity=".15"/><stop offset=".8" stop-color="#e50935"/><stop offset="1" stop-color="#ff7381"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="260" rx="22"/></clipPath>
+  <style>
+    @keyframes drift { to {transform:translate(130px,-32px)} }
+    @keyframes breathe { to {opacity:.35} }
+    .wave {animation:drift 7s ease-in-out infinite alternate}
+    .shine {animation:breathe 4s ease-in-out infinite alternate}
+    .reverse {animation-direction:alternate-reverse}
+    @media (prefers-reduced-motion:reduce){.wave,.shine{animation:none}}
+  </style>
+  <g id="ribbon" stroke="url(#silk)" fill="none">
+    <path opacity="0.38" stroke-width="1" d="M-200 32 C140 65 275 344 610 260 S970 145 1400 202"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 41 C140 73 275 339 610 258 S970 154 1400 194"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 50 C140 81 275 334 610 256 S970 163 1400 186"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 59 C140 89 275 329 610 254 S970 172 1400 178"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 68 C140 97 275 324 610 252 S970 181 1400 170"/>
+    <path opacity="1" stroke-width="2" d="M-200 77 C140 105 275 319 610 250 S970 190 1400 162"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 86 C140 113 275 314 610 248 S970 199 1400 154"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 95 C140 121 275 309 610 246 S970 208 1400 146"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 104 C140 129 275 304 610 244 S970 217 1400 138"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 113 C140 137 275 299 610 242 S970 226 1400 130"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 122 C140 145 275 294 610 240 S970 235 1400 122"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 131 C140 153 275 289 610 238 S970 244 1400 114"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 140 C140 161 275 284 610 236 S970 253 1400 106"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 149 C140 169 275 279 610 234 S970 262 1400 98"/>
+    <path opacity="0.38" stroke-width="1" d="M-200 158 C140 177 275 274 610 232 S970 271 1400 90"/>
+  </g>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="260" fill="url(#night)"/>
+  <g class="shine" fill="url(#glow)"><ellipse cx="110" cy="232" rx="375" ry="165"/><ellipse cx="1090" cy="28" rx="375" ry="165"/></g>
+  <g class="wave"><use href="#ribbon"/></g>
+  <g transform="rotate(180 600 130)"><g class="wave reverse"><use href="#ribbon"/></g></g>
+  <g class="shine reverse" fill="#ff93a0"><circle cx="48" cy="196" r="0.8"/><circle cx="185" cy="29" r="1.2"/><circle cx="322" cy="234" r="1.7"/><circle cx="459" cy="12" r="0.8"/><circle cx="596" cy="220" r="1.2"/><circle cx="733" cy="46" r="1.7"/><circle cx="870" cy="206" r="0.8"/><circle cx="1007" cy="29" r="1.2"/><circle cx="1144" cy="244" r="1.7"/><circle cx="81" cy="12" r="0.8"/><circle cx="218" cy="230" r="1.2"/><circle cx="355" cy="46" r="1.7"/><circle cx="492" cy="216" r="0.8"/><circle cx="629" cy="29" r="1.2"/><circle cx="766" cy="202" r="1.7"/><circle cx="903" cy="12" r="0.8"/><circle cx="1040" cy="240" r="1.2"/><circle cx="1177" cy="46" r="1.7"/><circle cx="114" cy="226" r="0.8"/><circle cx="251" cy="29" r="1.2"/><circle cx="388" cy="212" r="1.7"/><circle cx="525" cy="12" r="0.8"/><circle cx="662" cy="198" r="1.2"/><circle cx="799" cy="46" r="1.7"/><circle cx="936" cy="236" r="0.8"/><circle cx="1073" cy="29" r="1.2"/><circle cx="10" cy="222" r="1.7"/><circle cx="147" cy="12" r="0.8"/><circle cx="284" cy="208" r="1.2"/><circle cx="421" cy="46" r="1.7"/><circle cx="558" cy="246" r="0.8"/><circle cx="695" cy="29" r="1.2"/><circle cx="832" cy="232" r="1.7"/><circle cx="969" cy="12" r="0.8"/><circle cx="1106" cy="218" r="1.2"/><circle cx="43" cy="46" r="1.7"/></g>
+  <text x="600" y="151" fill="#fff7f7" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="700" text-anchor="middle">Hi, I'm Samuditha Kavishka</text>
+</g>
+</svg>
