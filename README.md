@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Samuditha Kavishka 👋</h1>
+<img src="./crimson-banner.svg" width="100%" alt="Hi, I'm Samuditha Kavishka">
 
 <p align="center">
   <strong>Software Engineering Undergraduate · Full-Stack Developer · AI Video Creator</strong>
