@@ -1,36 +1,41 @@
-<img src="./crimson-banner.svg" width="100%" alt="Hi, I'm Samuditha Kavishka">
+<img src="./night-shift.svg" width="100%" alt="Hi, I'm Samuditha Kavishka, a full-stack developer. A hooded programmer types against a rainy red skyline.">
 
 <p align="center">
-  <strong>Software Engineering Undergraduate · Full-Stack Developer · AI Video Creator</strong>
+  I'm a <strong>software engineering undergraduate</strong> who builds booking and billing apps.<br>
+  I explore ethical hacking with <strong>Kali Linux</strong> and make AI-generated vehicle showcases for YouTube.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/samuditha-kavishka-40235b363/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="https://github.com/samuditha-kavishka?tab=repositories"><img alt="Browse my repositories" src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/samuditha-kavishka-40235b363/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-B51D35?style=for-the-badge"></a>
+  <a href="https://github.com/samuditha-kavishka?tab=repositories"><img alt="Browse all repositories" src="https://img.shields.io/badge/All_repositories-21151C?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 ## Featured projects
 
-I build web apps for people on both sides of a service, from guests booking a stay to staff managing reservations.
-
-| Project | What I built | Stack |
-| :--- | :--- | :--- |
-| [**Forest Peak Cabana**](https://github.com/samuditha-kavishka/forest-peak-cabana) | A resort booking site with guest accounts and separate portals for staff and administrators. | PHP · MySQL |
-| [**Sports Club ERP**](https://github.com/samuditha-kavishka/Sports-Club-ERP) | A sports club management prototype that connects a React interface to a C# API. | Next.js · ASP.NET Core · SQLite |
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/samuditha-kavishka/forest-peak-cabana"><img src="./forest-peak.svg" width="100%" alt="Forest Peak Cabana repository"></a>
+  <p><strong>PHP · MySQL · JavaScript</strong></p>
+  <p>Guests can reserve a cabana and review past stays. Staff manage rooms and bookings through a separate portal.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/samuditha-kavishka/Sports-Club-ERP"><img src="./sports-club.svg" width="100%" alt="Sports Club ERP repository"></a>
+  <p><strong>Next.js · ASP.NET Core · SQLite</strong></p>
+  <p>When a member books a court or pool, this prototype calculates the fee and creates an invoice in the same transaction.</p>
+</td>
+</tr>
+</table>
 
 ## Languages and tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,py,html,php,mysql,react,nextjs,cs,dotnet,kali,idea,github&perline=7" alt="Java, Spring, Python, HTML, PHP, MySQL, React, Next.js, C#, .NET, Kali Linux, IntelliJ IDEA and GitHub">
+  <img src="https://skillicons.dev/icons?i=java,spring,py,php,cs,dotnet,mysql,html,js,react,nextjs,kali,idea,github&amp;perline=7" alt="Java, Spring, Python, PHP, C#, .NET, MySQL, HTML, JavaScript, React, Next.js, Kali Linux, IntelliJ IDEA and GitHub">
 </p>
-
-## Beyond web development
-
-- 🛡️ I explore ethical hacking with **Kali Linux**.
-- 🎬 I use AI to create **cinematic vehicle showcases** for YouTube.
-
-Working on something in **Java**, **Python** or **web development**? [Let's talk on LinkedIn](https://www.linkedin.com/in/samuditha-kavishka-40235b363/).
 
 ## Contributions
 
-<img width="100%" src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/github-contribution-grid-snake.svg" alt="Animated snake moving through my GitHub contribution calendar">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/github-contribution-grid-snake.svg" alt="Animated snake moving through my GitHub contribution calendar">
+</picture>
