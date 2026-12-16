@@ -33,6 +33,6 @@
   <img src="https://skillicons.dev/icons?i=java,spring,py,php,cs,dotnet,mysql,html,js,react,nextjs,kali,idea,github&amp;perline=7" alt="Java, Spring, Python, PHP, C#, .NET, MySQL, HTML, JavaScript, React, Next.js, Kali Linux, IntelliJ IDEA and GitHub">
 </p>
 
-## Contributions
+<a id="contributions"></a>
 
-<img width="100%" src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/city.svg" alt="Contribution City. Each foreground building represents one day of the last six weeks. Taller towers show more contributions.">
+<img width="100%" src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/refs/heads/output/city.svg" alt="Contribution. Light travels from active days in the red GitHub calendar to a bonsai tree, where a leaf unfolds.">
