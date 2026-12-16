@@ -36,19 +36,22 @@ async function publicCalendar() {
 }
 
 function validate(entries) {
-  const days = entries.sort(([a],[b]) => a.localeCompare(b)).slice(-N);
-  if (days.length !== N || days.some(([date,n],i) =>
+  const days = entries.filter(([date])=>date <= new Date().toISOString().slice(0,10)).sort(([a],[b]) => a.localeCompare(b));
+  if (days.length < N || days.some(([date,n],i) =>
       !/^\d{4}-\d\d-\d\d$/.test(date) || !Number.isSafeInteger(n) || n < 0 ||
       (i && Date.parse(date)-Date.parse(days[i-1][0])!==86400000))) {
     throw Error('Incomplete contribution data. Keeping previous city.');
   }
+  const year = days.at(-1)[0].slice(0,4);
+  if (!days.some(([d])=>d === year+'-01-01')) throw Error('Missing start of year');
   return days;
 }
 
-const days = await calendar().then(validate).catch(err => {
+const history = await calendar().then(validate).catch(err => {
   console.warn(err.message, 'Trying public calendar');
   return publicCalendar().then(validate);
 });
+const days = history.slice(-N);
 const sum = days.reduce((s,[,n]) => s+n,0);
 const peak = Math.max(1,...days.map(([,n]) => n));
 const dateLabel = i => new Date(days[i][0]).toLocaleDateString('en-GB',
@@ -161,5 +164,68 @@ ${repeat(7,i=>rect(32+i*189,330,1,23,'#732039'))}
 <text x="1166" y="400" text-anchor="end" font-size="19">42 days · Taller towers mean more contributions</text>
 </g>
 </svg>`;
-writeFileSync('city.svg',svg);
+writeFileSync('city.svg',svg.replace('viewBox="0 0 1200 424" width="1200" height="424"', 'viewBox="0 0 1200 960" width="1200" height="960"').replace('</svg>', rooftop()+'</svg>'));
 console.log(title);
+
+function rooftop() {
+  const year = days.at(-1)[0].slice(0,4);
+  const annual = history.filter(([date])=>date.startsWith(year));
+  const total = annual.reduce((sum,[,count])=>sum+count,0);
+  const goal=500, progress=Math.min(1,total/goal);
+  const active=annual.filter(([,count])=>count>0);
+  const weekday=new Date(year+'-01-01T00:00:00Z').getUTCDay();
+  const slots=new Map();
+  const monthLabels=[];
+  const tiles=annual.map(([date,count],index)=>{
+    const position=index+weekday, x=36+Math.floor(position/7)*21, y=806+(position%7)*17.5;
+    slots.set(date,[x+8,y+7]);
+    if(date.endsWith('-01')) monthLabels.push('<text x="'+x+'" y="795">'+new Date(date).toLocaleDateString('en-US',{month:'short',timeZone:'UTC'})+'</text>');
+    const color=count===0?'#30121d':count===1?'#7e1835':count<=3?'#c52b43':count<=7?'#ef4b53':'#ff9281';
+    return '<g><title>'+date+' · '+count+'</title>'+rect(x,y,17,14,color,'rx="3"')+'</g>';
+  }).join('');
+  const crown=[[610,515,65],[540,545,74],[710,559,99],[454,595,105],[655,610,79],[796,635,100],[523,648,94]];
+  const trunk='M587 718 C561 687 626 676 635 645 S571 604 606 575 S649 544 625 519';
+  const branches=crown.map(([x,y],i)=>{
+    const baseY=[554,586,584,622,642,666,679][i];
+    const baseX=[628,601,601,607,634,624,607][i];
+    return 'M'+baseX+' '+baseY+' Q'+(baseX+(x-baseX)*.6)+' '+(baseY+10)+' '+x+' '+y;
+  });
+  let foliage='';
+  crown.forEach(([cx,cy,spread],k)=>{
+    foliage+=path(branches[k],'none','stroke="#85464a" stroke-width="9" stroke-linecap="round"');
+    for(let i=0;i<45;i++){
+      const a=r(628)/100, radius=Math.sqrt(r(100)/100), dx=Math.cos(a)*radius*spread, dy=Math.sin(a)*radius*18;
+      const x=cx+dx,y=cy+dy-Math.sin(Math.PI*(dx/spread+1)/2)*9;
+      foliage+=path('M'+cx+' '+(cy+5)+' Q'+(cx+dx*.34)+' '+(cy+13)+' '+x+' '+y,'none','stroke="#63313d" stroke-width="1.6"');
+      const lit=r(100)<20+progress*80;
+      foliage+='<g transform="translate('+x+' '+y+') rotate('+(r(100)-60)+')">'+path('M-11 2Q-4-9 10-4Q6 5-11 2Z',lit?['#ff7b72','#e43c50','#9e1738'][r(3)]:'#501927')+'</g>';
+    }
+  });
+  const sources=active.slice(-6);
+  const duration=4.5*sources.length;
+  const healing=sources.map(([date],i)=>{
+    const [x,y]=slots.get(date), k=i%crown.length, [tx,ty]=crown[k];
+    const branch=branches[k], joint=branch.slice(1).split(' Q')[0];
+    const route='M'+x+' '+y+' C'+x+' 762 520 790 587 718 C561 687 626 676 635 645 Q615 626 '+joint+branch.slice(branch.indexOf(' Q'));
+    const motion='dur="'+duration+'s" begin="'+(4.5*i)+'s" repeatCount="indefinite"';
+    const t=n=>(n/duration).toFixed(5);
+    return '<g class="heal"><rect x="'+(x-8)+'" y="'+(y-7)+'" width="17" height="14" rx="3" fill="#ffe0b7" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;'+t(.25)+';'+t(1)+';1" '+motion+'/></rect>'+
+    '<circle r="4" fill="#ffdfbb" opacity="0"><animateMotion path="'+route+'" keyPoints="0;1;1" keyTimes="0;'+t(2.5)+';1" calcMode="linear" '+motion+'/>'+
+    '<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;'+t(.2)+';'+t(2.4)+';'+t(2.6)+';1" '+motion+'/></circle>'+
+    '<g transform="translate('+tx+' '+ty+')"><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;'+t(2.25)+';'+t(2.6)+';'+t(3.8)+';'+t(4.4)+';1" '+motion+'/>'+
+    '<animateTransform attributeName="transform" type="scale" values=".2 .05;.2 .05;1 1;1 1" keyTimes="0;'+t(2.25)+';'+t(3.3)+';1" '+motion+'/>'+path('M0 0Q2-22 29-25Q24-2 0 0Z','#ff9485')+'</g></g></g>';
+  }).join('');
+  return '<g><desc>Annual goal: '+total+' of '+goal+' contributions. Light travels from active days to the bonsai.</desc><style>@media(prefers-reduced-motion:reduce){.heal{display:none}}</style>'+
+    rect(0,435,1200,525,'#110910','rx="18"')+shine(685,622,385,171)+
+    '<g opacity=".23" transform="translate(0 500) scale(1 .75)">'+horizon(0)+'</g>'+
+    rect(0,728,1200,4,'#ab3242')+rect(0,732,1200,40,'#180c16')+
+    '<text x="38" y="501" font-size="38" font-weight="700">Rooftop Bonsai</text><text x="40" y="539" class="mono">'+year+' · ANNUAL GOAL</text>'+
+    '<text x="40" y="597" font-size="42">'+total+' / '+goal+'</text>'+rect(40,614,238,5,'#422030')+rect(40,614,238*progress,5,'#ff5764')+
+    path(trunk,'none','stroke="#482328" stroke-width="29" stroke-linecap="round"')+
+    path(trunk,'none','stroke="#bb7168" stroke-width="8" transform="translate(-5 0)"')+foliage+
+    path('M520 704Q592 693 668 704L652 729Q595 739 535 729Z','#2a1726','stroke="#b16a70" stroke-width="2"')+
+    path('M516 703Q594 694 671 703Q594 714 516 703Z','#9a4653')+
+    '<g fill="#d2a1a9" font-size="15">'+monthLabels.join('')+'</g>'+tiles+healing+
+    (progress===1?'<g transform="translate(611 484)">'+repeat(5,i=>'<ellipse cy="-6" rx="4.5" ry="8" fill="#fff4ed" transform="rotate('+i*72+')"/>')+light(0,0,3,'#ffbd70')+'</g>':'')+'</g>';
+}
+
