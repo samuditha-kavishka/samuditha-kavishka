@@ -4,7 +4,7 @@
   I'm a <strong>software engineering undergraduate</strong> who builds booking and billing apps.<br>
   I explore ethical hacking with <strong>Kali Linux</strong> and make AI generated videos for YouTube.
 </p>
-
+ 
 <p align="center">
   <a href="https://www.linkedin.com/in/samuditha-kavishka-40235b363/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-B51D35?style=for-the-badge"></a>
   <a href="https://github.com/samuditha-kavishka?tab=repositories"><img alt="Browse all repositories" src="https://img.shields.io/badge/All_repositories-21151C?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
