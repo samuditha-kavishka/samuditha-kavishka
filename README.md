@@ -32,7 +32,12 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,py,php,cs,dotnet,mysql,html,js,react,nextjs,kali,idea,github&amp;perline=7" alt="Java, Spring, Python, PHP, C#, .NET, MySQL, HTML, JavaScript, React, Next.js, Kali Linux, IntelliJ IDEA and GitHub">
+</p><p align="center">
+  <a href="https://n8n.io/"><img alt="n8n" src="https://img.shields.io/badge/n8n-B51D35?style=for-the-badge&amp;logo=n8n&amp;logoColor=white"></a>
+  <a href="https://ollama.com/"><img alt="Ollama" src="https://img.shields.io/badge/Ollama-21151C?style=for-the-badge&amp;logo=ollama&amp;logoColor=white"></a>
 </p>
+
+
 
 <a id="contributions"></a>
 
