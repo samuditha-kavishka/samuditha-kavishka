@@ -52,5 +52,6 @@
 
 <a id="contributions"></a>
 
-<img width="100%" src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/city.svg?layout=bonsai-716" alt="Contribution. Light travels from active days in the red GitHub calendar to a bonsai tree, where a leaf unfolds.">
-
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/output/city.svg?layout=bonsai-716" alt="Contribution. Light travels from active days in the red GitHub calendar to a bonsai tree, where a leaf unfolds.">
+</p>
