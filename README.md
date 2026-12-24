@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/43fc9e25946f09aeaa03ba84b1326e7c339cb629/night-shift.svg" width="100%" alt="Hi, I'm Samuditha Kavishka, a software engineering undergraduate, full-stack developer and content creator. A hooded programmer types against a rainy red skyline.">
+<img src="https://raw.githubusercontent.com/samuditha-kavishka/samuditha-kavishka/b8dd55dda522698218a77bbf1d9f63caef01307e/night-shift.svg" width="100%" alt="Hi, I'm Samuditha Kavishka, a software engineering undergraduate, workflow automation developer, full-stack developer and content creator. A hooded programmer types against a rainy red skyline.">
 
 <p align="center">
   I'm a <strong>software engineering undergraduate</strong> who builds booking and billing apps.<br>
